@@ -1,75 +1,29 @@
-# Nuxt Minimal Starter
+# 📊 Интерактивный дашборд продаж (Nuxt 3 + Pinia)
 
-Look at the [Nuxt documentation](https://nuxt.com/docs/getting-started/introduction) to learn more.
+Этот проект — учебный пример аналитического дашборда на **Nuxt 3**, который показывает продажи за разные периоды времени.  
+Используется **Pinia** для управления состоянием и встроенный **API Nuxt** для получения данных.
 
-## Setup
+---
 
-Make sure to install dependencies:
+## 🚀 Стек технологий
+
+- **Nuxt 3** — современный фреймворк на Vue.js
+- **TypeScript** — строгая типизация
+- **Pinia** — управление состоянием приложения
+- **Day.js** — работа с датами
+- **PrimeVue / Tailwind** (по необходимости) — UI-компоненты и стилизация
+
+
+## ⚙️ Установка и запуск
 
 ```bash
-# npm
+
+# 1. Установить зависимости
 npm install
 
-# pnpm
-pnpm install
-
-# yarn
-yarn install
-
-# bun
-bun install
-```
-
-## Development Server
-
-Start the development server on `http://localhost:3000`:
-
-```bash
-# npm
+# 2. Запустить в режиме разработки
 npm run dev
 
-# pnpm
-pnpm dev
-
-# yarn
-yarn dev
-
-# bun
-bun run dev
-```
-
-## Production
-
-Build the application for production:
-
-```bash
-# npm
+# 3. Сборка и предпросмотр для продакшена
 npm run build
-
-# pnpm
-pnpm build
-
-# yarn
-yarn build
-
-# bun
-bun run build
-```
-
-Locally preview production build:
-
-```bash
-# npm
 npm run preview
-
-# pnpm
-pnpm preview
-
-# yarn
-yarn preview
-
-# bun
-bun run preview
-```
-
-Check out the [deployment documentation](https://nuxt.com/docs/getting-started/deployment) for more information.
