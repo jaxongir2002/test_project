@@ -18,6 +18,9 @@ watch(dates, (val) => {
 </script>
 
 <template>
+  <div class="text-5xl font-bold">
+    Аналитика продаж
+  </div>
   <div class="flex gap-4 items-center max-sm:flex-col ">
     <SelectButton v-model="value" :options="['Сегодня','Неделя','Месяц','Диапазон']"/>
     <DatePicker class="max-sm:w-full" placeholder="Произвольный диапазон" v-model="dates" selectionMode="range" :manualInput="false"/>

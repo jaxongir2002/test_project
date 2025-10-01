@@ -1,17 +1,16 @@
 <template>
-  <div class="card">
+  <div class="card dark:bg-gray-800 rounded-2xl p-3">
     <Chart
         type="line"
         :data="chartData"
         :options="chartOptions"
-        class="h-[30rem]"
     />
   </div>
 </template>
 
 <script setup lang="ts">
-import {computed} from "vue";
-import {useDashboardStore} from "~/stores/useDashboardStore";
+import { computed } from "vue";
+import { useDashboardStore } from "~/stores/useDashboardStore";
 
 const store = useDashboardStore();
 
@@ -40,13 +39,13 @@ const chartData = computed(() => {
     };
   });
 
-  return {labels, datasets};
+  return { labels, datasets };
 });
 
 const chartOptions = {
   responsive: true,
   plugins: {
-    legend: {labels: {color: "#333"}},
+    legend: { labels: { color: "#333" } },
     tooltip: {
       enabled: true,
       callbacks: {
@@ -55,8 +54,8 @@ const chartOptions = {
     },
   },
   scales: {
-    x: {ticks: {color: "#666"}},
-    y: {ticks: {color: "#666"}},
+    x: { ticks: { color: "#666" } },
+    y: { ticks: { color: "#666" } },
   },
 };
 
